@@ -1,0 +1,31 @@
+# Data: never commit the dataset or anything derived that can be rebuilt.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/PROVENANCE.json
+data/processed/*
+!data/processed/.gitkeep
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets - never commit
+.env
+*.pem
+*.key
+secrets.*
